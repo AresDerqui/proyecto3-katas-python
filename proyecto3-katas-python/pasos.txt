@@ -1,0 +1,20 @@
+MIS NOTAS DEL PROYECTO - KATAS PYTHON
+
+Aquí explico un poco cómo he ido sacando cada ejercicio y los pasos que he seguido para que todo funcione bien.
+
+1. Organización inicial:
+Lo primero que hice fue leer todas las katas para ver cuáles eran parecidas. He decidido meter todo en un único archivo (.py) para que sea más fácil de revisar, separando cada ejercicio con su enunciado arriba, tal como pedían las instrucciones.
+
+2. Uso de funciones de Python:
+- Para los ejercicios de listas, he intentado usar a tope map(), filter() y reduce() en lugar de hacer bucles for normales. Al principio me costó un poco pillar la sintaxis de las funciones lambda dentro de estas funciones, pero una vez que entiendes que la lambda es como una función "rápida", te ahorra mucho código.
+- En el ejercicio del factorial, he usado recursividad (que la función se llame a sí misma) porque es la forma más limpia de hacerlo, aunque hay que tener cuidado con el caso base para que no se quede en un bucle infinito.
+
+3. Control de errores (Exceptions):
+En los ejercicios de pedir datos al usuario (como la edad o la división), he añadido bloques try/except. Me parece importante porque si el usuario mete una letra en vez de un número, el programa se rompe, y con esto he conseguido que devuelva un mensaje de error más amigable. También he creado una excepción propia para cuando una lista está vacía.
+
+4. Programación Orientada a Objetos:
+- Clase Arbol: Aquí lo que hice fue crear una lista para las ramas. Cada vez que añadía una, le metía un "1" a esa lista y luego con un bucle hacía que todas crecieran a la vez.
+- Clase UsuarioBanco: Este me gustó porque he conectado los métodos. Por ejemplo, para que la transferencia funcione, primero llamo al método de "retirar" del que envía y luego al de "agregar" del que recibe. Si el primero falla por falta de dinero, la transferencia ni se hace.
+
+5. Limpieza de código:
+He intentado que los nombres de las variables se entiendan (nada de poner 'x' o 'y' a todo) y he respetado los espacios para que el código no se vea apelotonado y sea fácil de leer.
